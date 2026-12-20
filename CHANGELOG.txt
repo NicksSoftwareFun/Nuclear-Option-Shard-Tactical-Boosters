@@ -1,0 +1,12 @@
+Shard Tactical Boosters changelog
+=================================
+
+1.0.0 (2026-12-20)
+- First release for Nuclear Option 0.35.2.
+- Jump boosters cut into the Shard's hull: stern and bow mains, a bow pair, an aft pair and four midship sustainers.
+- Hold J and right-click water to jump 3 to 40 km: turn and run-up, low arc over terrain, suicide-burn landing.
+- Attitude pulses during launch and landing, and both mains with trim pulses from 75 m.
+- Spray and splashes where the exhaust meets the water; no bow spray or wake in the air.
+- AI Shards jump to shorten long routes, close on targets, break away when badly damaged and escape missile salvos.
+- Nearby Shards jump together in formation, launching 0.5 to 4 s apart.
+- Unit panel shows "aligning to jump" and "jumping".

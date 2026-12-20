@@ -1,0 +1,10 @@
+plugin/lib/
+plugin/bin/
+plugin/obj/
+bin/
+obj/
+__pycache__/
+*.blend
+*.blend1
+*.fbx
+*.obj

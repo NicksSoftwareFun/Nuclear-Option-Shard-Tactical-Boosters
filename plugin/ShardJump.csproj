@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>ShardTacticalBoosters</AssemblyName>
+    <RootNamespace>ShardJump</RootNamespace>
+    <Version>1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Optimize>true</Optimize>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\*.bin" LogicalName="ShardJump.%(Filename).bin" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="lib\BepInEx.dll" Private="false" />
+    <Reference Include="lib\0Harmony.dll" Private="false" />
+    <Reference Include="lib\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="lib\Mirage.dll" Private="false" />
+    <Reference Include="lib\UniTask.dll" Private="false" />
+    <Reference Include="lib\netstandard.dll" Private="false" />
+    <Reference Include="lib\UnityEngine.dll" Private="false" />
+    <Reference Include="lib\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="lib\UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="lib\UnityEngine.ParticleSystemModule.dll" Private="false" />
+    <Reference Include="lib\UnityEngine.AudioModule.dll" Private="false" />
+    <Reference Include="lib\UnityEngine.InputLegacyModule.dll" Private="false" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,28 @@
+{
+  "id": "ShardTacticalBoosters",
+  "displayName": "Shard Tactical Boosters",
+  "description": "Jump boosters cut into the Shard corvette's hull: hold J and right-click water to leap 3 to 40 km over land. AI Shards jump on their own to shorten routes, close on targets, break away and escape missile salvos, and nearby Shards jump together.",
+  "tags": ["mod", "Ships", "plugin"],
+  "urls": [
+    { "name": "info", "url": "https://github.com/NicksSoftwareFun/Nuclear-Option-Shard-Tactical-Boosters" }
+  ],
+  "authors": ["NicksSoftwareFun"],
+  "isClientOrServer": "Both",
+  "githubOwner": "NicksSoftwareFun",
+  "githubRepoName": "Nuclear-Option-Shard-Tactical-Boosters",
+  "autoUpdateArtifacts": "True",
+  "isAiAssisted": "True",
+  "releaseAssetName": "ShardTacticalBoosters.dll",
+  "artifacts": [
+    {
+      "fileName": "ShardTacticalBoosters.dll",
+      "version": "1.0.0",
+      "category": "release",
+      "type": "plugin",
+      "gameVersion": "0.35.2",
+      "downloadUrl": "https://github.com/NicksSoftwareFun/Nuclear-Option-Shard-Tactical-Boosters/releases/download/v1.0.0/ShardTacticalBoosters.dll",
+      "hash": "sha256:928B7D9E743F0646030F4A7D9B7185817F6FD1387D406968C8EB3914B7CC7779",
+      "dependencies": []
+    }
+  ]
+}
